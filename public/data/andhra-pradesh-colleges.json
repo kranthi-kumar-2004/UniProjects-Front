@@ -1,0 +1,1478 @@
+[
+  {
+    "id": 1,
+    "collegeName": "JNTUA College of Engineering",
+    "town": "Anantapur",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 2,
+    "collegeName": "SKU College of Engineering and Technology",
+    "town": "Anantapuram",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 3,
+    "collegeName": "Anantha Lakshmi Institute of Technology and Sciences",
+    "town": "Anantapur",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 4,
+    "collegeName": "BIT Institute of Technology",
+    "town": "Hindupur",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 5,
+    "collegeName": "Chiranjeevi Reddy Institute of Engineering and Technology",
+    "town": "Nantapur",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 6,
+    "collegeName": "Gates Institute of Technology",
+    "town": "Gooty",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 7,
+    "collegeName": "PVKK Institute of Technology",
+    "town": "Anantapuramu",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 8,
+    "collegeName": "Sanskrithi School of Engineering",
+    "town": "Puttaparthi",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 9,
+    "collegeName": "Sir C.V. Raman Institute of Technology and Sciences",
+    "town": "Tadipatri",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 10,
+    "collegeName": "Sri Balaji PG College (MCA)",
+    "town": "Anantapuramu",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 11,
+    "collegeName": "Sri Venkateswara Institute of Technology",
+    "town": "Hampapuram",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 12,
+    "collegeName": "Srinivasa Ramanujan Institute of Technology",
+    "town": "Anantapur",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 13,
+    "collegeName": "Tadipatri Engineering College",
+    "town": "Tadipatri",
+    "district": "Ananthapuramu"
+  },
+  {
+    "id": 14,
+    "collegeName": "Annamacharya PG College of Computer Studies",
+    "town": "Rajampet",
+    "district": "Annamayya"
+  },
+  {
+    "id": 15,
+    "collegeName": "Bhaskar Institute of Technology and Science",
+    "town": "Rayachoty",
+    "district": "Annamayya"
+  },
+  {
+    "id": 16,
+    "collegeName": "JNTUA College of Engineering",
+    "town": "Kalikiri",
+    "district": "Chittoor"
+  },
+  {
+    "id": 17,
+    "collegeName": "SVU College of Engineering",
+    "town": "Tirupati",
+    "district": "Chittoor"
+  },
+  {
+    "id": 18,
+    "collegeName": "Chadalawada Ramanamma Engineering College",
+    "town": "Renigunta Road",
+    "district": "Chittoor"
+  },
+  {
+    "id": 19,
+    "collegeName": "Aditya College of Engineering",
+    "town": "Madanapalle",
+    "district": "Chittoor"
+  },
+  {
+    "id": 20,
+    "collegeName": "Bharath Educational Society Group of Institutions",
+    "town": "Madanapalle",
+    "district": "Chittoor"
+  },
+  {
+    "id": 21,
+    "collegeName": "KMM Institute of Technology and Science",
+    "town": "Tirupati",
+    "district": "Chittoor"
+  },
+  {
+    "id": 22,
+    "collegeName": "Kuppam Engineering College",
+    "town": "Kuppam",
+    "district": "Chittoor"
+  },
+  {
+    "id": 23,
+    "collegeName": "MJR College of Engineering and Technology",
+    "town": "Piler",
+    "district": "Chittoor"
+  },
+  {
+    "id": 24,
+    "collegeName": "Madanapalle Institute of Technology and Science",
+    "town": "Madanapalle",
+    "district": "Chittoor"
+  },
+  {
+    "id": 25,
+    "collegeName": "Mother Theresa Institute of Engineering and Technology",
+    "town": "Palamaner",
+    "district": "Chittoor"
+  },
+  {
+    "id": 26,
+    "collegeName": "Siddartha Educational Academy Group of Institutions",
+    "town": "Tirupati",
+    "district": "Chittoor"
+  },
+  {
+    "id": 27,
+    "collegeName": "Siddartha Institute of Science and Technology",
+    "town": "Puttur",
+    "district": "Chittoor"
+  },
+  {
+    "id": 28,
+    "collegeName": "Siddharth Institute of Engineering and Technology",
+    "town": "Puttur",
+    "district": "Chittoor"
+  },
+  {
+    "id": 29,
+    "collegeName": "Sree Rama Engineering College",
+    "town": "Tirupati",
+    "district": "Chittoor"
+  },
+  {
+    "id": 30,
+    "collegeName": "Sree Vidyanikethan Engineering College",
+    "town": "Tirupati",
+    "district": "Chittoor"
+  },
+  {
+    "id": 31,
+    "collegeName": "Sri Venkateswara College of Engineering and Technology",
+    "town": "Chittoor",
+    "district": "Chittoor"
+  },
+  {
+    "id": 32,
+    "collegeName": "Sri Venkateswara College of Engineering",
+    "town": "Karakambadi Road",
+    "district": "Chittoor"
+  },
+  {
+    "id": 33,
+    "collegeName": "VEMU Institute of Technology",
+    "town": "Chittoor",
+    "district": "Chittoor"
+  },
+  {
+    "id": 34,
+    "collegeName": "Vijayam Institute of Technology",
+    "town": "Sundararajapuram",
+    "district": "Chittoor"
+  },
+  {
+    "id": 35,
+    "collegeName": "Viswam Engineering College",
+    "town": "Madanapalle",
+    "district": "Chittoor"
+  },
+  {
+    "id": 36,
+    "collegeName": "Bonam Venkata Chalamayya Engineering College",
+    "town": "Odalarevu",
+    "district": "Dr. B.R. Ambedkar Konaseema"
+  },
+  {
+    "id": 37,
+    "collegeName": "Bonam Venkata Chalamayya Institute of Technology and Science",
+    "town": "Batlapalem",
+    "district": "Dr. B.R. Ambedkar Konaseema"
+  },
+  {
+    "id": 38,
+    "collegeName": "Srinivasa Institute of Engineering and Technology",
+    "town": "Amalapuram",
+    "district": "Dr. B.R. Ambedkar Konaseema"
+  },
+  {
+    "id": 39,
+    "collegeName": "VSM College of Engineering",
+    "town": "Ramachandrapuram",
+    "district": "Dr. B.R. Ambedkar Konaseema"
+  },
+  {
+    "id": 40,
+    "collegeName": "University College of Engineering",
+    "town": "Rajahmundry",
+    "district": "East Godavari"
+  },
+  {
+    "id": 41,
+    "collegeName": "University College of Engineering Kakinada",
+    "town": "Kakinada",
+    "district": "East Godavari"
+  },
+  {
+    "id": 42,
+    "collegeName": "Adarsh College of Engineering",
+    "town": "Kakinada",
+    "district": "East Godavari"
+  },
+  {
+    "id": 43,
+    "collegeName": "Aditya College of Engineering and Technology",
+    "town": "Surampalem",
+    "district": "East Godavari"
+  },
+  {
+    "id": 44,
+    "collegeName": "BVC College of Engineering",
+    "town": "Rajahmundry",
+    "district": "East Godavari"
+  },
+  {
+    "id": 45,
+    "collegeName": "Chaitanya Institute of Science and Technology",
+    "town": "Kakinada",
+    "district": "East Godavari"
+  },
+  {
+    "id": 46,
+    "collegeName": "Dr. Paul Raj Engineering College",
+    "town": "Alluri Sitarama Raju",
+    "district": "East Godavari"
+  },
+  {
+    "id": 47,
+    "collegeName": "GIET Engineering College",
+    "town": "Rajahmundry",
+    "district": "East Godavari"
+  },
+  {
+    "id": 48,
+    "collegeName": "Godavari Institute of Engineering and Technology",
+    "town": "Rajahmundry",
+    "district": "East Godavari"
+  },
+  {
+    "id": 49,
+    "collegeName": "International School of Technology and Sciences for Women",
+    "town": "Rajahmundry",
+    "district": "East Godavari"
+  },
+  {
+    "id": 50,
+    "collegeName": "Kakinada Institute of Engineering and Technology",
+    "town": "Kakinada",
+    "district": "East Godavari"
+  },
+  {
+    "id": 51,
+    "collegeName": "Kakinada Institute of Engineering and Technology II",
+    "town": "Kakinada",
+    "district": "East Godavari"
+  },
+  {
+    "id": 52,
+    "collegeName": "Kakinada Institute of Engineering and Technology for Women",
+    "town": "Kakinada",
+    "district": "East Godavari"
+  },
+  {
+    "id": 53,
+    "collegeName": "Kakinada Institute of Technological Sciences",
+    "town": "Ramachandrapuram",
+    "district": "East Godavari"
+  },
+  {
+    "id": 54,
+    "collegeName": "Kakinada Institute of Technology and Science",
+    "town": "Peddapuram",
+    "district": "East Godavari"
+  },
+  {
+    "id": 55,
+    "collegeName": "Lenora College of Engineering",
+    "town": "Rampachodavaram",
+    "district": "East Godavari"
+  },
+  {
+    "id": 56,
+    "collegeName": "Pydah College of Engineering",
+    "town": "Kakinada",
+    "district": "East Godavari"
+  },
+  {
+    "id": 57,
+    "collegeName": "Rajamahendri Institute of Engineering and Technology",
+    "town": "Rajahmundry",
+    "district": "East Godavari"
+  },
+  {
+    "id": 58,
+    "collegeName": "West Godavari Institute of Science and Engineering",
+    "town": "Tadepalligudem",
+    "district": "East Godavari"
+  },
+  {
+    "id": 59,
+    "collegeName": "RGUKT Nuzvid",
+    "town": "Nuzvid",
+    "district": "Eluru"
+  },
+  {
+    "id": 60,
+    "collegeName": "Eluru College of Engineering and Technology",
+    "town": "Eluru",
+    "district": "Eluru"
+  },
+  {
+    "id": 61,
+    "collegeName": "Helapuri Institute of Technology and Science",
+    "town": "Eluru",
+    "district": "Eluru"
+  },
+  {
+    "id": 62,
+    "collegeName": "Ramachandra College of Engineering",
+    "town": "Eluru",
+    "district": "Eluru"
+  },
+  {
+    "id": 63,
+    "collegeName": "Sir C.R.R. College of Engineering",
+    "town": "Eluru",
+    "district": "Eluru"
+  },
+  {
+    "id": 64,
+    "collegeName": "Sri Sarathi Institute of Engineering and Technology",
+    "town": "Nuzvid",
+    "district": "Eluru"
+  },
+  {
+    "id": 65,
+    "collegeName": "University College of Engineering and Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 66,
+    "collegeName": "University College of Engineering JNTUK",
+    "town": "Narasaraopet",
+    "district": "Guntur"
+  },
+  {
+    "id": 67,
+    "collegeName": "A.M. Reddy Memorial College of Engineering and Technology",
+    "town": "Narasaraopet",
+    "district": "Guntur"
+  },
+  {
+    "id": 68,
+    "collegeName": "Bapatla Engineering College",
+    "town": "Bapatla",
+    "district": "Guntur"
+  },
+  {
+    "id": 69,
+    "collegeName": "Bapatla Women's Engineering College",
+    "town": "Bapatla",
+    "district": "Guntur"
+  },
+  {
+    "id": 70,
+    "collegeName": "Chalapathi Institute of Engineering and Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 71,
+    "collegeName": "Chalapathi Institute of Technology",
+    "town": "Tadikonda",
+    "district": "Guntur"
+  },
+  {
+    "id": 72,
+    "collegeName": "Eswar College of Engineering",
+    "town": "Narasaraopet",
+    "district": "Guntur"
+  },
+  {
+    "id": 73,
+    "collegeName": "G.V.R. and S. College of Engineering and Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 74,
+    "collegeName": "Hindu College of Engineering and Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 75,
+    "collegeName": "Kallam Haranadhareddy Institute of Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 76,
+    "collegeName": "KITS Akshar Institute of Technology",
+    "town": "Yanamadala",
+    "district": "Guntur"
+  },
+  {
+    "id": 77,
+    "collegeName": "KKR and KSR Institute of Technology and Sciences",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 78,
+    "collegeName": "Malineni Lakshmaiah Women's Engineering College",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 79,
+    "collegeName": "Malineni Perumallu Educational Society Group of Institutions",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 80,
+    "collegeName": "MAM Women's Engineering College",
+    "town": "Kesanupalli",
+    "district": "Guntur"
+  },
+  {
+    "id": 81,
+    "collegeName": "Nalanda Institute of PG Studies",
+    "town": "Sattenapalli",
+    "district": "Guntur"
+  },
+  {
+    "id": 82,
+    "collegeName": "Nannapaneni Venkat Rao College of Engineering and Technology",
+    "town": "Tenali",
+    "district": "Guntur"
+  },
+  {
+    "id": 83,
+    "collegeName": "Narasaraopeta Institute of Technology",
+    "town": "Narasaraopet",
+    "district": "Guntur"
+  },
+  {
+    "id": 84,
+    "collegeName": "Newton's Institute of Science and Technology",
+    "town": "Macherla",
+    "district": "Guntur"
+  },
+  {
+    "id": 85,
+    "collegeName": "NRI Institute of Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 86,
+    "collegeName": "Priyadarshini Institute of Technology and Sciences",
+    "town": "Tenali",
+    "district": "Guntur"
+  },
+  {
+    "id": 87,
+    "collegeName": "Priyadarshini Institute of Technology and Sciences for Women",
+    "town": "Tenali",
+    "district": "Guntur"
+  },
+  {
+    "id": 88,
+    "collegeName": "RVR and JC College of Engineering",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 89,
+    "collegeName": "RV Institute of Technology",
+    "town": "Chebrolu",
+    "district": "Guntur"
+  },
+  {
+    "id": 90,
+    "collegeName": "Sai Tirumala Nalabothu Venkata Rao Engineering College",
+    "town": "Nadendla",
+    "district": "Guntur"
+  },
+  {
+    "id": 91,
+    "collegeName": "Sri Chundi Ranganayakulu Engineering College",
+    "town": "Chilakaluripet",
+    "district": "Guntur"
+  },
+  {
+    "id": 92,
+    "collegeName": "Sri Mittapalli College of Engineering",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 93,
+    "collegeName": "St. Mary's Group of Institutions",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 94,
+    "collegeName": "St. Mary's Women's Engineering College",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 95,
+    "collegeName": "Tirumala Engineering College",
+    "town": "Narasaraopet",
+    "district": "Guntur"
+  },
+  {
+    "id": 96,
+    "collegeName": "Universal College of Engineering and Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 97,
+    "collegeName": "Varaprasad Reddy Institute of Technology",
+    "town": "Sattenapalli",
+    "district": "Guntur"
+  },
+  {
+    "id": 98,
+    "collegeName": "Vasireddy Venkatadri Institute of Technology",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 99,
+    "collegeName": "Velaga Nageswara Rao College of Engineering",
+    "town": "Ponnur",
+    "district": "Guntur"
+  },
+  {
+    "id": 100,
+    "collegeName": "Vignan's Lara Institute of Technology and Science",
+    "town": "Vadlamudi",
+    "district": "Guntur"
+  },
+  {
+    "id": 101,
+    "collegeName": "Vignan's Nirula Institute of Technology and Science for Women",
+    "town": "Guntur",
+    "district": "Guntur"
+  },
+  {
+    "id": 102,
+    "collegeName": "Ideal Institute of Technology",
+    "town": "Kakinada",
+    "district": "Kakinada"
+  },
+  {
+    "id": 103,
+    "collegeName": "Pragati Engineering College",
+    "town": "Peddapuram",
+    "district": "Kakinada"
+  },
+  {
+    "id": 104,
+    "collegeName": "Central Institute of Plastics Engineering and Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 105,
+    "collegeName": "Akkineni Nageswara Rao College of Engineering and Technology",
+    "town": "Gudivada",
+    "district": "Krishna"
+  },
+  {
+    "id": 106,
+    "collegeName": "Amrita Sai Institute of Science and Technology",
+    "town": "Kanchikacherla",
+    "district": "Krishna"
+  },
+  {
+    "id": 107,
+    "collegeName": "Andhra Loyola Institute of Engineering and Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 108,
+    "collegeName": "DJR College of Engineering and Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 109,
+    "collegeName": "Dhanekula Institute of Engineering and Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 110,
+    "collegeName": "DVR and Dr. HS MIC College of Technology",
+    "town": "Kanchikacherla",
+    "district": "Krishna"
+  },
+  {
+    "id": 111,
+    "collegeName": "Mandava Institute of Engineering and Technology",
+    "town": "Jaggayyapet",
+    "district": "Krishna"
+  },
+  {
+    "id": 112,
+    "collegeName": "MVR College of Engineering and Technology",
+    "town": "Paritala",
+    "district": "Krishna"
+  },
+  {
+    "id": 113,
+    "collegeName": "Nimra College of Engineering and Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 114,
+    "collegeName": "NRI Institute of Technology",
+    "town": "Agiripalli",
+    "district": "Krishna"
+  },
+  {
+    "id": 115,
+    "collegeName": "Paladugu Parvathi Devi College of Engineering and Technology",
+    "town": "Surampalli",
+    "district": "Krishna"
+  },
+  {
+    "id": 116,
+    "collegeName": "Potti Sriramulu Chalavadi Mallikarjuna Rao College of Engineering and Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 117,
+    "collegeName": "Prasad V Potluri Siddhartha Institute of Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 118,
+    "collegeName": "RK College of Engineering",
+    "town": "Ibrahimpatnam",
+    "district": "Krishna"
+  },
+  {
+    "id": 119,
+    "collegeName": "Seshadri Rao Gudlavalleru Engineering College",
+    "town": "Gudlavalleru",
+    "district": "Krishna"
+  },
+  {
+    "id": 120,
+    "collegeName": "Sri Vasavi Institute of Engineering and Technology",
+    "town": "Pedana",
+    "district": "Krishna"
+  },
+  {
+    "id": 121,
+    "collegeName": "SRK Institute of Technology",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 122,
+    "collegeName": "Usha Rama College of Engineering and Technology",
+    "town": "Telaprolu",
+    "district": "Krishna"
+  },
+  {
+    "id": 123,
+    "collegeName": "Vijaya Institute of Technology for Women",
+    "town": "Vijayawada",
+    "district": "Krishna"
+  },
+  {
+    "id": 124,
+    "collegeName": "VKR VNB and AGK College of Engineering",
+    "town": "Gudivada",
+    "district": "Krishna"
+  },
+  {
+    "id": 125,
+    "collegeName": "Yalamanchili Janardhana Rao Daita Madhusudana Sastry College of Engineering",
+    "town": "Machilipatnam",
+    "district": "Krishna"
+  },
+  {
+    "id": 126,
+    "collegeName": "Ashoka Women's Engineering College",
+    "town": "Kurnool",
+    "district": "Kurnool"
+  },
+  {
+    "id": 127,
+    "collegeName": "Bheema Institute of Technology and Sciences",
+    "town": "Adoni",
+    "district": "Kurnool"
+  },
+  {
+    "id": 128,
+    "collegeName": "Brindavan Institute of Technology and Science",
+    "town": "Kurnool",
+    "district": "Kurnool"
+  },
+  {
+    "id": 129,
+    "collegeName": "Dr. K.V. Subba Reddy Institute of Technology",
+    "town": "Kurnool",
+    "district": "Kurnool"
+  },
+  {
+    "id": 130,
+    "collegeName": "G. Pulla Reddy Engineering College",
+    "town": "Kurnool",
+    "district": "Kurnool"
+  },
+  {
+    "id": 131,
+    "collegeName": "G. Pullaiah College of Engineering and Technology",
+    "town": "Kurnool",
+    "district": "Kurnool"
+  },
+  {
+    "id": 132,
+    "collegeName": "Prabhath Institute of Computer Sciences",
+    "town": "Nandyal",
+    "district": "Kurnool"
+  },
+  {
+    "id": 133,
+    "collegeName": "Rajeev Gandhi Memorial College of Engineering and Technology",
+    "town": "Nandyal",
+    "district": "Kurnool"
+  },
+  {
+    "id": 134,
+    "collegeName": "Ravindra College of Engineering for Women",
+    "town": "Kurnool",
+    "district": "Kurnool"
+  },
+  {
+    "id": 135,
+    "collegeName": "Santhiram Engineering College",
+    "town": "Nandyal",
+    "district": "Kurnool"
+  },
+  {
+    "id": 136,
+    "collegeName": "St. John's College of Engineering and Technology",
+    "town": "Yemmiganur",
+    "district": "Kurnool"
+  },
+  {
+    "id": 137,
+    "collegeName": "Nova College of Engineering and Technology",
+    "town": "Vijayawada",
+    "district": "NTR"
+  },
+  {
+    "id": 138,
+    "collegeName": "Lakireddy Bali Reddy College of Engineering",
+    "town": "Mylavaram",
+    "district": "NTR"
+  },
+  {
+    "id": 139,
+    "collegeName": "Nova PG MCA",
+    "town": "Ibrahimpatnam",
+    "district": "NTR"
+  },
+  {
+    "id": 140,
+    "collegeName": "Sree Vahini Institute of Science and Technology",
+    "town": "Tiruvuru",
+    "district": "NTR"
+  },
+  {
+    "id": 141,
+    "collegeName": "Vikas College of Engineering and Technology",
+    "town": "Vijayawada Rural",
+    "district": "NTR"
+  },
+  {
+    "id": 142,
+    "collegeName": "Vikas Group of Institutions",
+    "town": "Vijayawada",
+    "district": "NTR"
+  },
+  {
+    "id": 143,
+    "collegeName": "SVR Engineering College",
+    "town": "Nandyal",
+    "district": "Nandyal"
+  },
+  {
+    "id": 144,
+    "collegeName": "Narasaraopeta Engineering College",
+    "town": "Narasaraopet",
+    "district": "Palnadu"
+  },
+  {
+    "id": 145,
+    "collegeName": "Newton's Institute of Engineering",
+    "town": "Macherla",
+    "district": "Palnadu"
+  },
+  {
+    "id": 146,
+    "collegeName": "RGUKT Ongole",
+    "town": "Ongole",
+    "district": "Prakasam"
+  },
+  {
+    "id": 147,
+    "collegeName": "ABR College of Engineering and Technology",
+    "town": "Kanigiri",
+    "district": "Prakasam"
+  },
+  {
+    "id": 148,
+    "collegeName": "A1 Global Institute of Engineering and Technology",
+    "town": "Markapur",
+    "district": "Prakasam"
+  },
+  {
+    "id": 149,
+    "collegeName": "Bellamkonda Institute of Technology and Science",
+    "town": "Podili",
+    "district": "Prakasam"
+  },
+  {
+    "id": 150,
+    "collegeName": "Buchepalli Venkayamma Subbareddy Engineering College",
+    "town": "Chimakurthy",
+    "district": "Prakasam"
+  },
+  {
+    "id": 151,
+    "collegeName": "Chirala Engineering College",
+    "town": "Chirala",
+    "district": "Prakasam"
+  },
+  {
+    "id": 152,
+    "collegeName": "Dr. Samuel George Institute of Engineering and Technology",
+    "town": "Markapur",
+    "district": "Prakasam"
+  },
+  {
+    "id": 153,
+    "collegeName": "Indira Institute of Technology and Sciences",
+    "town": "Markapur",
+    "district": "Prakasam"
+  },
+  {
+    "id": 154,
+    "collegeName": "Krishna Chaitanya Institute of Technology and Sciences",
+    "town": "Markapur",
+    "district": "Prakasam"
+  },
+  {
+    "id": 155,
+    "collegeName": "Malineni Suseelamma Women's Engineering College",
+    "town": "Singarayakonda",
+    "district": "Prakasam"
+  },
+  {
+    "id": 156,
+    "collegeName": "PACE Institute of Technology and Sciences",
+    "town": "Ongole",
+    "district": "Prakasam"
+  },
+  {
+    "id": 157,
+    "collegeName": "Prakasam Engineering College",
+    "town": "Kandukur",
+    "district": "Prakasam"
+  },
+  {
+    "id": 158,
+    "collegeName": "QIS College of Engineering and Technology",
+    "town": "Ongole",
+    "district": "Prakasam"
+  },
+  {
+    "id": 159,
+    "collegeName": "RISE Krishna Sai Gandhi Group of Institutions",
+    "town": "Ongole",
+    "district": "Prakasam"
+  },
+  {
+    "id": 160,
+    "collegeName": "RISE Krishna Sai Prakasam Group of Institutions",
+    "town": "Ongole",
+    "district": "Prakasam"
+  },
+  {
+    "id": 161,
+    "collegeName": "Sri Harshini College of Engineering and Technology for Women",
+    "town": "Ongole",
+    "district": "Prakasam"
+  },
+  {
+    "id": 162,
+    "collegeName": "Sri Nagarjuna Institute of Technology",
+    "town": "Ongole",
+    "district": "Prakasam"
+  },
+  {
+    "id": 163,
+    "collegeName": "St. Ann's College of Engineering and Technology",
+    "town": "Chirala",
+    "district": "Prakasam"
+  },
+  {
+    "id": 164,
+    "collegeName": "VRS and YRN College of Engineering and Technology",
+    "town": "Chirala",
+    "district": "Prakasam"
+  },
+  {
+    "id": 165,
+    "collegeName": "Andhra Engineering College",
+    "town": "Nellore",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 166,
+    "collegeName": "Audisankara College of Engineering and Technology",
+    "town": "Gudur",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 167,
+    "collegeName": "Damisetty Bala Suresh Institute of Technology",
+    "town": "Kavali",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 168,
+    "collegeName": "Geethanjali Institute of Science and Technology",
+    "town": "Gangavaram",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 169,
+    "collegeName": "Gokulakrishna College of Engineering",
+    "town": "Sullurupeta",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 170,
+    "collegeName": "NBKR Institute of Science and Technology",
+    "town": "Kota",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 171,
+    "collegeName": "Narayana Engineering College",
+    "town": "Nellore",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 172,
+    "collegeName": "Narayana Engineering College",
+    "town": "Gudur",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 173,
+    "collegeName": "Parvatha Reddy Babul Reddy Visvodaya Institute of Technology and Science",
+    "town": "Kavali",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 174,
+    "collegeName": "Priyadarshini College of Engineering and Technology",
+    "town": "Nellore",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 175,
+    "collegeName": "Quba College of Engineering and Technology",
+    "town": "Nellore",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 176,
+    "collegeName": "Rami Reddy Subbarami Reddy Engineering College",
+    "town": "Kavali",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 177,
+    "collegeName": "Sree Venkateswara College of Engineering",
+    "town": "Nellore",
+    "district": "SPSR Nellore"
+  },
+  {
+    "id": 178,
+    "collegeName": "RGUKT Srikakulam",
+    "town": "Srikakulam",
+    "district": "Srikakulam"
+  },
+  {
+    "id": 179,
+    "collegeName": "Sri Sivani College of Engineering",
+    "town": "Srikakulam",
+    "district": "Srikakulam"
+  },
+  {
+    "id": 180,
+    "collegeName": "Sri Venkateswara College of Engineering and Technology",
+    "town": "Etcherla",
+    "district": "Srikakulam"
+  },
+  {
+    "id": 181,
+    "collegeName": "Annamacharya Institute of Technology and Sciences",
+    "town": "Tirupati",
+    "district": "Tirupati"
+  },
+  {
+    "id": 182,
+    "collegeName": "SV College of Engineering",
+    "town": "Puttur",
+    "district": "Tirupati"
+  },
+  {
+    "id": 183,
+    "collegeName": "Sri Venkatesa Perumal College of Engineering and Technology",
+    "town": "Puttur",
+    "district": "Tirupati"
+  },
+  {
+    "id": 184,
+    "collegeName": "Andhra University College of Engineering",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 185,
+    "collegeName": "College of Engineering for Women",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 186,
+    "collegeName": "MSME Technology Centre",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 187,
+    "collegeName": "All Saints PG College",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 188,
+    "collegeName": "Anil Neerukonda Institute of Technology and Sciences",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 189,
+    "collegeName": "Avanthi Institute of Engineering and Technology",
+    "town": "Narsipatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 190,
+    "collegeName": "Baba Institute of Technology and Science",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 191,
+    "collegeName": "Behara College of Engineering and Technology",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 192,
+    "collegeName": "Chaitanya Engineering College",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 193,
+    "collegeName": "Dadi Institute of Engineering and Technology",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 194,
+    "collegeName": "Dr. Lankapalli Bullayya College of Engineering",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 195,
+    "collegeName": "Gayatri Vidya Parishad College of Engineering",
+    "town": "Madhurawada",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 196,
+    "collegeName": "Gayatri Vidya Parishad College of Engineering for Women",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 197,
+    "collegeName": "Gonna Institute of Information Technology and Science",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 198,
+    "collegeName": "NS Raju Institute of Engineering and Technology",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 199,
+    "collegeName": "Nadimpalli Satyanarayana Raju Institute of Technology",
+    "town": "Sontyam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 200,
+    "collegeName": "Raghu Engineering College",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 201,
+    "collegeName": "Sai Ganapathi Engineering College for Women",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 202,
+    "collegeName": "Sanketika Vidya Parishad Engineering College",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 203,
+    "collegeName": "Simhadri Educational Society Group of Institutions",
+    "town": "Narapadu",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 204,
+    "collegeName": "Vignan's Institute of Engineering for Women",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 205,
+    "collegeName": "Vignan's Institute of Information Technology",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 206,
+    "collegeName": "Visakha Institute of Engineering and Technology",
+    "town": "Visakhapatnam",
+    "district": "Visakhapatnam"
+  },
+  {
+    "id": 207,
+    "collegeName": "JNTU-GV College of Engineering",
+    "town": "Vizianagaram",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 208,
+    "collegeName": "Avanthi Institute of Engineering and Technology",
+    "town": "Vizianagaram",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 209,
+    "collegeName": "Avanthi's Research and Technological Academy",
+    "town": "Vizianagaram",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 210,
+    "collegeName": "Avanthi's St. Theresa Institute of Engineering and Technology",
+    "town": "Garividi",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 211,
+    "collegeName": "GMR Institute of Technology",
+    "town": "Rajam",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 212,
+    "collegeName": "Gokul Group of Institutions",
+    "town": "Piridi",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 213,
+    "collegeName": "Lendi Institute of Engineering and Technology",
+    "town": "Vizianagaram",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 214,
+    "collegeName": "Maharaj Vijayaram Gajapathi Raj College of Engineering",
+    "town": "Chintalavalasa",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 215,
+    "collegeName": "Miracle Educational Society Group of Institutions",
+    "town": "Vizianagaram",
+    "district": "Vizianagaram"
+  },
+  {
+    "id": 216,
+    "collegeName": "Bhimavaram Institute of Engineering and Technology",
+    "town": "Bhimavaram",
+    "district": "West Godavari"
+  },
+  {
+    "id": 217,
+    "collegeName": "DNR College of Engineering and Technology",
+    "town": "Bhimavaram",
+    "district": "West Godavari"
+  },
+  {
+    "id": 218,
+    "collegeName": "Nova College of Engineering and Technology",
+    "town": "Jangareddygudem",
+    "district": "West Godavari"
+  },
+  {
+    "id": 219,
+    "collegeName": "Sasi Institute of Technology and Engineering",
+    "town": "Tadepalligudem",
+    "district": "West Godavari"
+  },
+  {
+    "id": 220,
+    "collegeName": "Shri Vishnu Engineering College for Women",
+    "town": "Bhimavaram",
+    "district": "West Godavari"
+  },
+  {
+    "id": 221,
+    "collegeName": "Sri Vasavi Engineering College",
+    "town": "Tadepalligudem",
+    "district": "West Godavari"
+  },
+  {
+    "id": 222,
+    "collegeName": "SRKR Engineering College",
+    "town": "Bhimavaram",
+    "district": "West Godavari"
+  },
+  {
+    "id": 223,
+    "collegeName": "Swarnandhra College of Engineering and Technology",
+    "town": "Narsapur",
+    "district": "West Godavari"
+  },
+  {
+    "id": 224,
+    "collegeName": "Vishnu Institute of Technology",
+    "town": "Bhimavaram",
+    "district": "West Godavari"
+  },
+  {
+    "id": 225,
+    "collegeName": "JNTUA College of Engineering",
+    "town": "Pulivendula",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 226,
+    "collegeName": "RGUKT RK Valley",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 227,
+    "collegeName": "YSR Engineering College of YVU",
+    "town": "Proddatur",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 228,
+    "collegeName": "Srinivasa Institute of Technology and Sciences",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 229,
+    "collegeName": "Acharya College of Engineering",
+    "town": "Badvel",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 230,
+    "collegeName": "Annamacharya Institute of Technology and Sciences",
+    "town": "Rajampet",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 231,
+    "collegeName": "Annamacharya Institute of Technology and Sciences",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 232,
+    "collegeName": "Chaitanya Bharathi Institute of Technology",
+    "town": "Proddatur",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 233,
+    "collegeName": "Gitams Business and IT School",
+    "town": "Chemmumiahpet",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 234,
+    "collegeName": "Global College of Engineering and Technology",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 235,
+    "collegeName": "KSRM College of Engineering",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 236,
+    "collegeName": "Kandula Lakshumma College of Engineering for Women",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 237,
+    "collegeName": "KORM College of Engineering",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 238,
+    "collegeName": "Narayanadri Institute of Science and Technology",
+    "town": "Rajampet",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 239,
+    "collegeName": "Sai Rajeswari Institute of Technology",
+    "town": "Proddatur",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 240,
+    "collegeName": "Sharada Post-Graduate Institute of Research and Technological Sciences",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 241,
+    "collegeName": "Sri Annamacharya Institute of Technology and Science",
+    "town": "Rajampet",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 242,
+    "collegeName": "Sri Datta Sai College of MCA",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 243,
+    "collegeName": "Sri Sai Institute of Technology and Science",
+    "town": "Rayachoti",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 244,
+    "collegeName": "Sri Venkateswara College of Engineering",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 245,
+    "collegeName": "Sri Venkateswara Institute of Technology and Sciences",
+    "town": "Kadapa",
+    "district": "YSR Kadapa"
+  },
+  {
+    "id": 246,
+    "collegeName": "Vaagdevi Institute of Technology and Science",
+    "town": "Proddatur",
+    "district": "YSR Kadapa"
+  }
+]
