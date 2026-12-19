@@ -117,9 +117,7 @@ function MyProjects() {
 
             {/* Header */}
             <section>
-                <p className="text-sm font-semibold text-purple-700">
-                    MY WORKSPACE
-                </p>
+                
 
                 <h1 className="text-2xl sm:text-3xl font-extrabold text-[#241735] mt-2">
                     My Projects
@@ -130,46 +128,7 @@ function MyProjects() {
                 </p>
             </section>
 
-            {/* Statistics */}
-            <section className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-5">
-
-                <div className="bg-white rounded-2xl border border-purple-100 p-4 sm:p-5">
-                    <FolderOpen className="text-purple-600 mb-3" size={25} />
-
-                    <h2 className="text-2xl font-bold text-[#241735]">
-                        {loading ? "..." : projects.length}
-                    </h2>
-
-                    <p className="text-xs text-gray-500 mt-1">
-                        Total Projects
-                    </p>
-                </div>
-
-                <div className="bg-white rounded-2xl border border-purple-100 p-4 sm:p-5">
-                    <Clock className="text-blue-600 mb-3" size={25} />
-
-                    <h2 className="text-2xl font-bold text-[#241735]">
-                        {loading ? "..." : activeCount}
-                    </h2>
-
-                    <p className="text-xs text-gray-500 mt-1">
-                        Active Projects
-                    </p>
-                </div>
-
-                <div className="bg-white rounded-2xl border border-purple-100 p-4 sm:p-5">
-                    <CheckCircle2 className="text-green-600 mb-3" size={25} />
-
-                    <h2 className="text-2xl font-bold text-[#241735]">
-                        {loading ? "..." : completedCount}
-                    </h2>
-
-                    <p className="text-xs text-gray-500 mt-1">
-                        Completed Projects
-                    </p>
-                </div>
-
-            </section>
+           c
 
             {/* Search and Filter */}
             <section className="bg-white rounded-2xl border border-purple-100 p-4">

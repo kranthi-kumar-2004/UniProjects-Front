@@ -60,13 +60,45 @@ function Login() {
     confirmPassword: "",
   });
 
-  // Redirect after successful login
-  const redirectAfterLogin = () => {
-    const destination =
-      location.state?.from?.pathname || "/dashboard";
+  // Role-based redirect after successful login
+const redirectAfterLogin = () => {
 
-    navigate(destination, { replace: true });
-  };
+    let authenticatedUser = null;
+
+    try {
+        authenticatedUser = JSON.parse(
+            sessionStorage.getItem("user")
+        );
+    } catch {
+        authenticatedUser = null;
+    }
+
+    const role = String(authenticatedUser?.role || "")
+        .replace("ROLE_", "")
+        .toUpperCase();
+
+    if (role === "ADMIN") {
+        navigate("/admin", { replace: true });
+        return;
+    }
+
+    if (role === "STUDENT") {
+
+        const destination =
+            location.state?.from?.pathname || "/dashboard";
+
+        navigate(
+            destination.startsWith("/admin")
+                ? "/dashboard"
+                : destination,
+            { replace: true }
+        );
+
+        return;
+    }
+
+    navigate("/login", { replace: true });
+};
 
   // Decode Google profile
   const decodeGoogleProfile = (credential) => {
