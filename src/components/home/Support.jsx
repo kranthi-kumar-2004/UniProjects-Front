@@ -31,7 +31,7 @@ function Support() {
             </p>
 
             <Link
-              to="/contact"
+              to="/contact-s"
               className="mt-8 inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-4 font-bold text-white transition hover:bg-primary-light"
             >
               Contact Support

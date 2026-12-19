@@ -8,7 +8,8 @@ import {
     CreditCard,
     ClipboardList,
     Gift,
-    User
+    User,
+    Headphones
 } from "lucide-react";
 
 import {
@@ -32,6 +33,7 @@ const pageTitles = {
     "/admin/payments": "Payments",
     "/admin/custom-requests": "Custom Requests",
     "/admin/referrals": "Referrals",
+    "/admin/support": "Support Inbox",
     "/admin/settings": "Settings"
 };
 
@@ -50,6 +52,11 @@ const adminMenuItems = [
         name: "Referrals",
         path: "/admin/referrals",
         icon: Gift
+    },
+    {
+        name: "Support Inbox",
+        path: "/admin/support",
+        icon: Headphones
     },
     {
         name: "Settings",
@@ -71,35 +78,39 @@ function AdminHeader() {
 
     const title = pageTitles[location.pathname] || "Administration";
 
-    // Close dropdown when clicking outside
     useEffect(() => {
 
         const handleClickOutside = (event) => {
+
             if (
                 dropdownRef.current &&
                 !dropdownRef.current.contains(event.target)
             ) {
                 setAccountOpen(false);
             }
+
         };
 
         const handleEscape = (event) => {
+
             if (event.key === "Escape") {
                 setAccountOpen(false);
             }
+
         };
 
         document.addEventListener("mousedown", handleClickOutside);
         document.addEventListener("keydown", handleEscape);
 
         return () => {
+
             document.removeEventListener("mousedown", handleClickOutside);
             document.removeEventListener("keydown", handleEscape);
+
         };
 
     }, []);
 
-    // Logout
     const handleLogout = () => {
 
         setAccountOpen(false);
@@ -109,21 +120,23 @@ function AdminHeader() {
         navigate("/login", {
             replace: true
         });
+
     };
 
-    // Navigate from dropdown
     const handleNavigation = (path) => {
 
         setAccountOpen(false);
 
         navigate(path);
+
     };
 
     return (
 
-        <header className="sticky top-0 z-30 flex h-[72px] items-center justify-between border-b border-gray-200 bg-white px-12 sm:px-24 lg:px-32 xl:px-40">
+        <header className="sticky top-0 z-30 flex h-[72px] items-center justify-between border-b border-gray-200 bg-white px-4 sm:px-8 lg:px-12">
 
             {/* LEFT SECTION */}
+
             <div className="flex items-center gap-3">
 
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white">
@@ -144,11 +157,12 @@ function AdminHeader() {
 
             </div>
 
-
             {/* RIGHT SECTION */}
+
             <div className="flex items-center gap-3">
 
                 {/* Notifications */}
+
                 <button
                     type="button"
                     aria-label="Notifications"
@@ -161,17 +175,16 @@ function AdminHeader() {
 
                 </button>
 
-
                 {/* PROFILE DROPDOWN */}
+
                 <div
                     className="relative"
                     ref={dropdownRef}
                 >
 
-                    {/* Profile Button */}
                     <button
                         type="button"
-                        onClick={() => setAccountOpen((prev) => !prev)}
+                        onClick={() => setAccountOpen(prev => !prev)}
                         aria-expanded={accountOpen}
                         aria-label="Admin account menu"
                         className="flex items-center gap-2 rounded-full p-1.5 transition hover:bg-gray-100"
@@ -190,13 +203,14 @@ function AdminHeader() {
 
                     </button>
 
+                    {/* DROPDOWN */}
 
-                    {/* Dropdown Content */}
                     {accountOpen && (
 
                         <div className="absolute right-0 top-14 z-50 w-72 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-xl">
 
-                            {/* Admin Information */}
+                            {/* ADMIN INFORMATION */}
+
                             <div className="border-b border-gray-100 bg-gray-50/70 p-4">
 
                                 <div className="flex items-center gap-3">
@@ -225,20 +239,21 @@ function AdminHeader() {
 
                             </div>
 
+                            {/* MANAGEMENT LINKS */}
 
-                            {/* Management Links */}
                             <div className="p-2">
 
                                 <p className="px-3 py-2 text-[11px] font-semibold uppercase tracking-wider text-gray-400">
                                     Management
                                 </p>
 
-                                {adminMenuItems.map((item) => {
+                                {adminMenuItems.map(item => {
 
                                     const Icon = item.icon;
 
                                     const isActive =
-                                        location.pathname === item.path;
+                                        location.pathname === item.path ||
+                                        location.pathname.startsWith(item.path + "/");
 
                                     return (
 
@@ -265,8 +280,8 @@ function AdminHeader() {
 
                             </div>
 
+                            {/* LOGOUT */}
 
-                            {/* Logout */}
                             <div className="border-t border-gray-100 p-2">
 
                                 <button
@@ -292,7 +307,9 @@ function AdminHeader() {
             </div>
 
         </header>
+
     );
+
 }
 
 export default AdminHeader;

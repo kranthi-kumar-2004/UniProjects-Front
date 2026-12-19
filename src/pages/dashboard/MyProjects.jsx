@@ -128,7 +128,7 @@ function MyProjects() {
                 </p>
             </section>
 
-           c
+           
 
             {/* Search and Filter */}
             <section className="bg-white rounded-2xl border border-purple-100 p-4">

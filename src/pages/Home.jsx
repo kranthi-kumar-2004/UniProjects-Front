@@ -1084,7 +1084,7 @@ function Home() {
               </p>
 
               <Link
-                to="/contact"
+                to="/contact-s"
                 className="mt-7 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-primary px-7 py-4 text-sm font-bold text-white transition hover:bg-primary-light sm:mt-8 sm:w-auto sm:text-base"
               >
                 Contact Support
